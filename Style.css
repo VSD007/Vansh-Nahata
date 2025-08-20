@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(246, 214, 186);
+    color: white;
+}
+
+nav {
+    background-color: black;
+    font-family: 'poppins', sans-serif;
+    height: 90px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    list-style: none;
+    padding: 0 23px;
+    font-size: 1.3rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: burlywood;
+}
+
+nav ul li a:hover {
+    color: rgb(215, 148, 61);
+    text-decoration: underline;
+}
+
+.left {
+    font-size: 1.6rem;
+}
+
+.logo {
+    margin: 20px 20px;
+}
+
+.logo img {
+    height: 175px;
+}
+
+.logo {
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 200px;
+    margin-top: 0px;
+}
+
+.banner {
+    background-color: #005f73;
+    padding: 15px 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    color: #ffffff;
+    font-size: 50px;
+    font-weight: bold;
+    width: 60%;
+    height: 20vh;
+}
+
+.banner .fa-heart{
+    color: red;
+}
+
+
+.search {
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+.search input {
+    width: 400px;
+    align-items: center;
+    margin-left: 36%;
+    margin-right: 20%;
+    height: 50px;
+    font-size: 18px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+    transform: 0.7s ease-in-out;
+}
+
+.search input:focus {
+    width: 500px;
+}
+
+/*------------------------MAIN PAGE----------------------------------------*/
+.popular{
+    color: #333333;
+}
+
+.popular a{
+    color: #111111;
+    text-align: center;
+    margin-top: 30px;
+    font-weight: bold;
+    font-size: 3rem;
+    text-decoration: underline;
+}
+
+.popular a:hover{
+    text-decoration: solid;
+}
+
+.items{
+    margin-top: 20px;
+    background: rgb(180, 157, 157);
+    height: 250px;
+    display: flex;
+}
+
+.items h2{
+    font-size: 30px;
+    color: rgb(31, 109, 220);
+    border: 2px;
+    font-weight: 500;
+    background-color: black;
+    width: 160px;
+}
+
+.fa-cart-shopping{
+    font-size: 20px;
+}
+
+.items img{
+    height: 250px;
+    width: 250px;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+
+.items p{
+    font-size: 28px;
+    margin: 4px 4px;
+    color: rgb(32, 93, 197);
+}
+
+.items a{
+    background-color: white;
+    text-decoration: none;
+    color: rgb(227, 133, 26);
+    font-size: 25px;
+}
+
+.items a:hover{
+    color: red;
+    background-color: black;
+    margin-top: 10px;
+}

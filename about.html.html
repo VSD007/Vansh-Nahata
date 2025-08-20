@@ -1,0 +1,97 @@
+<html>
+    <head>
+        <meta name="viewport" content="with=device-width, initial scale=1.0">
+        <title> 
+            Vikash Engineering Industries-About
+        </title>
+        <link rel="stylesheet" href="VEI.css">
+        <link rel="stylesheet" 
+        href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome/6.4.2/css/fontawesome.min.css">
+    </head>
+    <body>
+        <div id="loader">
+        </div>
+
+        <section class="sub-header">
+        <nav>
+            <a href="VEI.html"><img src="Images/vei1.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <lI><a href="VEI.html">Home</a></lI>
+                    <lI><a href="about.html.html">About</a></lI>
+                    <lI><a href="items.html.html">Items</a></lI>
+                    <lI><a href="contact.html.html">Contact</a></lI>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>About</h1>
+        </section>
+
+        <section class="about-us">
+            <div class="row">
+                <div class="about-col">
+                    <h1>We Are Eco Friendly Industries</h1>
+                    <P>In the present economical revolution in world, to survive in the present situation
+                         each and every industry needs to make implementation in their old style manufacturing process
+                          or has to adopt new Energy efficient Technology.</P>
+                          <a href="" class="hero-btn red-btn">Explore Now</a>
+                </div>
+                <div class="about-col">
+                    <img src="Images/plant1.png">
+                </div>
+            </div>
+        </section>
+
+
+
+
+<section class="footer">
+    <h4>About Us</h4>
+    <p>Established By Shree B.R Nahata in September,1984 'Vikash Engineering Industries'
+        is a leading Furnace manufacture in Gujarat , Madhya Pradesh and Maharashtra.<BR>
+        Vikash Nahata s/o B.r Nahata is leading VEI today and pushing it to the highest limits.
+    </p>
+    <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-linkedin"></i>
+    </div>
+    <p>Made with <i class="fa fa-heart-o"></i> by Vansh Nahata</p>
+</section>
+
+
+<!--------Javascript for Toggle Menu------->
+<script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showMenu(){
+        navLinks.style.right - "0";
+    }
+
+    function hideMenu(){
+        navLinks.style.right - "-200px";
+    }
+
+</script>
+
+
+<script>
+    
+    var loader = document.getElementById("loader");
+
+
+    window.addEventListener('load', function(load) {
+  window.removeEventListener('load', load, false);               
+  setTimeout(function(){loader.style.display = 'none'},2000);
+
+},false);
+
+
+
+</script>
+
+    </body>
+</html>

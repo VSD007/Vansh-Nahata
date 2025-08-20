@@ -1,0 +1,171 @@
+<html>
+    <head>
+        <meta name="viewport" content="with=device-width, initial scale=1.0">
+        <title> 
+            Vikash Engineering Industries
+        </title>
+        <link rel="stylesheet" href="VEI.css">
+    </head>
+    <body>
+
+        <div id="loader">
+        </div>
+
+        <section class="header">
+        <nav>
+            <a href="VEI.html"><img src="Images/vei1.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <lI><a href="VEI.html">Home</a></lI>
+                    <lI><a href="about.html.html">About</a></lI>
+                    <lI><a href="items.html.html">Items</a></lI>
+                    <lI><a href="contact.html.html">Contact</a></lI>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+
+ <div class="text-box">
+    <H1>Vikash Engineering Industries</H1>
+    <p>Vikash Engineering Industries is the company located at (Kadi), Gujarat, India 
+        for last 32 years. The company’s main line of activity is, research, development,
+        manufacturing and marketing of non-conventional & renewable energy equipments, i.e.
+        PRODUCER GAS PLANTS,FURNACE (OIL, GAS, ELECTRICITY  BASED)& KILN-OIL & GAS. The principal
+        of the firm has been active in the field for over a decade have successful track
+        records all over India for installation of our products with more then 280+ satisfied
+         clients.</p>
+    <a href="https://www.gassifire.com/index.html" class="hero-btn">Visit Us To Know More</a><BR><BR><BR>
+        </div>
+
+        </section>
+
+    <!-- Item -->
+
+    <section class="item">
+    <h1>Items we Sell</h1>
+    <p>We sell many products like Furnaces , Gas Chambers , Gas Plants.</p>
+
+    <div class="row">
+        <div class="course-col">
+            <h3>Furnaces</h3>
+            <p>Furnaces are used to melt metals and substance capable of high temprature</p>
+        </div>
+        <div class="course-col">
+            <h3>Gas Chambers</h3>
+            <p>Producer Gas is used as a fuel in various industries like iron manufacturing industries
+                has been used for iron production. Producer Gas is used to remove the carbon dioxide Gas
+                 from the fuel cells.</p>
+        </div>
+        <div class="course-col">
+            <h3>Gas Plants</h3>
+            <p>Gas plants are facotories developed for making of Dyes, Heating Substance(metal) & 
+                many More.
+            </p>
+        </div>
+</div>
+</section>
+
+
+<section class="factory">
+    <h1>Our Branches</h1>
+    <p>Our Facotry is in Kadi,Mehsana,Gujarat</p>
+
+    <div class="row">
+        <div class="factory-col">
+            <img src="Images/vei.png">
+            <div class="layer">
+                <h3>Kadi</h3>
+            </div>
+        </div>
+        <div class="factory-col">
+            <img src="Images/branch1.png">
+            <div class="layer">
+                <h3>Kalol</h3>
+            </div>
+        </div>
+        <div class="factory-col">
+            <img src="Images/plant1.png">
+            <div class="layer">
+                <h3>Mehsana</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="staff">
+    <h1>Our Staffs</h1>
+    <p>Our staffs are experienced and are safe working with machines, getting health facilities
+        and enjoy their work.
+    </p>
+
+    <div class="row">
+        <div class="staff-col">
+            <img src="Images/staff1.png">
+            <h3>Happy Staffs</h3>
+            <p>All of our staffs feel happy in our friendly environment</p>
+        </div>
+        <div class="staff-col">
+            <img src="Images/staff2.png">
+            <h3>Creative & Secure environment</h3>
+            <p>All of our staffs innovates their own ideas and designs machinery</p>
+        </div>
+        <div class="staff-col">
+            <img src="Images/staff3.png">
+            <h3>Ai Help</h3>
+            <p>In today's world Artificial Intelligence(AI) is the most helping agent</p>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <h1>For Enquiry Call Us on</h1>
+    <a href="contact.html.html" class="hero-btn">CONTACT US</a>
+</section>
+
+
+<section class="footer">
+    <h4>About Us</h4>
+    <p>Established By Shree B.R Nahata in September,1984 'Vikash Engineering Industries'
+        is a leading Furnace manufacture in Gujarat , Madhya Pradesh and Maharashtra.<BR>
+        Vikash Nahata s/o B.r Nahata is leading VEI today and pushing it to the highest limits.
+    </p>
+    <p>Made by Vansh Nahata</p>
+</section>
+
+
+<!--------Javascript for Toggle Menu------->
+<script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showMenu(){
+        navLinks.style.right - "0";
+    }
+
+    function hideMenu(){
+        navLinks.style.right - "-200px";
+    }
+
+</script>
+
+
+<script>
+    
+    var loader = document.getElementById("loader");
+
+
+    window.addEventListener('load', function(load) {
+  window.removeEventListener('load', load, false);               
+  setTimeout(function(){loader.style.display = 'none'},2000);
+
+},false);
+
+
+
+</script>
+
+
+
+
+    </body>
+</html>
